@@ -1,6 +1,6 @@
 ## API利用手順
-#### 0. 認証用のunixアカウントを作成
-#### 1. クライアント認証グラント用クライアントシークレット発行
+### 0. 認証用のunixアカウントを作成
+### 1. クライアント認証グラント用クライアントシークレット発行
 * clientコマンドを実行
 ~~~
 $ php artisan passport:client
@@ -28,7 +28,7 @@ Client ID: 3
 Client secret: bE3ylWTlveFjjMuOS31ZeX66QgYz1yawVY1n5k3Q
 ~~~
 
-#### 2.　/oauth/token にPOSTしてアクセストークンを取得
+### 2.　/oauth/token にPOSTしてアクセストークンを取得
 ~~~
 　パラメータ
     - grant_type : "client_credentials"
@@ -49,7 +49,7 @@ $curl -F "grant_type=client_credentials" -F "client_id=3" -F "client_secret=bE3y
 {"token_type":"Bearer","expires_in":899,"access_token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImNmZTkzOGE4YjExMTYzMWViNDQxYzcwNGU1NWE2OGUyMmY2ODI2ODEyNzRkZWY0N2YxNzRjMTYzOWJhOTcyYTQ0NWYzYjBlY2FjYWM3YzQzIn0.eyJhdWQiOiIzIiwianRpIjoiY2ZlOTM4YThiMTExNjMxZWI0NDFjNzA0ZTU1YTY4ZTIyZjY4MjY4MTI3NGRlZjQ3ZjE3NGMxNjM5YmE5NzJhNDQ1ZjNiMGVjYWNhYzdjNDMiLCJpYXQiOjE1MjU5NzExMjgsIm5iZiI6MTUyNTk3MTEyOCwiZXhwIjoxNTI1OTcyMDI3LCJzdWIiOiIiLCJzY29wZXMiOltdfQ.WXRbZniKUF0KAClsUnZD50kMKjgt7EfeNs9d14m63FmXRZ7eHrYV7Crl7QnM4_EoaKS22U9dW0DtDB6hR9R0StWGh-UllWZos7GUn4CzMSmMnlIeO9QkMnTghltcaFaeySdsaWgSrZlcdjqg5kg8rLhKHmeaQC3QW6SiZf5h5mU0uWAxLtf8V_Ah_PbBf0q_sHl3POEQ97_D3wR8EBC_W0AjsE3B9iDF6aabQzP0JfT6LFIrV3GJ4PV0dk6Q_AQTt6-_TnjAcKWTFAKtTgMDQ6ba7RvNegRoU92XBvfbMcCJCXv9xogrBN96o4tuSeufnW3n07-Lpnx3qlEFx5sIuov3K4LxN3grzMvZP_4pUaPqx0QUXHvXe0nLH3BvNI-_24aKmFA-ham2FScRIWL_JB-PBwp1ENhT6U0amPWHgfEl9IHZiElq0TvhuuW2tNeyMG2Iwbn2mXZp4qom6vswLLdIHX3yFHgeNwvv9z372YPQIfcSDp_I1Sgdw4B6X6EXS5czF5uJ-_KskfSaquwK2075fnrVZ5SoI10AvmhTnsN1fUx3fHSVPKUoNAAK-v_EKfVWasDNwCdpiw2K0sS_icoLPlG2Lh_r4vlNQkWh9pEtASi4yAwVMQkj8Lqmddqu96Px_yPHXMqpxmFbZvk1FxOfnJn13Lb3ZVoHDPN7rDs"}
 ~~~
 
-#### 3.　/api/v1/order-status にPOSTしてワンストップ
+### 3.　/api/v1/order-status にPOSTしてワンストップ寄附情報ステータスを取得
 　リクエストヘッダ（参考 https://readouble.com/laravel/5.5/ja/passport.html#passing-the-access-token ）
     - Accept: application/json
     - Authorization: Bearer (1で作成したアクセストークン)
