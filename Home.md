@@ -50,6 +50,7 @@ $curl -F "grant_type=client_credentials" -F "client_id=3" -F "client_secret=bE3y
 ~~~
 
 ### 3.　/api/v1/order-status にPOSTしてワンストップ寄附情報ステータスを取得
+~~~
 　リクエストヘッダ（参考 https://readouble.com/laravel/5.5/ja/passport.html#passing-the-access-token ）
     - Accept: application/json
     - Authorization: Bearer (1で作成したアクセストークン)
@@ -65,6 +66,7 @@ $curl -F "grant_type=client_credentials" -F "client_id=3" -F "client_secret=bE3y
         },
         (リクエストのonestop_id件数分繰り返し)
     ]
+~~~
 ###### curl によるアクセス例
 * リクエスト
 ~~~
